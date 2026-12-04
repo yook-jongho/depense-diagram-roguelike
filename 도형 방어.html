@@ -12,8 +12,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;600;700&display=swap" rel="stylesheet">
-  <script type="module" crossorigin src="./assets/도형 방어-DuVah8Oh.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/도형 방어-FJKSgBIt.css">
+  <script type="module" crossorigin src="./assets/도형 방어-DIc-_yUL.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/도형 방어-DtYcendM.css">
 </head>
 <body>
 <div class="app">
@@ -115,6 +115,19 @@
         <p class="rank-me" id="boardMe"></p>
       </div>
       <button class="btn-main" id="boardClose">닫기</button>
+    </div>
+    <div class="overlay hidden" id="installOv" role="dialog" aria-labelledby="installTitle">
+      <img class="install-icon" src="icons/icon-192.png" alt="" width="72" height="72">
+      <h2 id="installTitle">앱으로 설치하기</h2>
+      <p id="installMsg">홈 화면에 설치하면 전체 화면으로 더 쾌적하게, 인터넷 없이도 즐길 수 있어요.</p>
+      <ol class="install-steps hidden" id="installSteps">
+        <li>Safari 아래쪽의 <b>공유</b> 버튼 <span class="ios-share" aria-hidden="true"></span>을 누르세요.</li>
+        <li><b>홈 화면에 추가</b>를 고르세요.</li>
+      </ol>
+      <div class="btn-row">
+        <button class="btn-main" id="installBtn">설치</button>
+        <button class="btn-sub" id="installLater">나중에</button>
+      </div>
     </div>
   </main>
 
