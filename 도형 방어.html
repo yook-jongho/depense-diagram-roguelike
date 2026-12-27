@@ -9,11 +9,15 @@
 <link rel="apple-touch-icon" href="icons/icon-192.png">
 <meta name="theme-color" content="#E9EDF3" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#10141C" media="(prefers-color-scheme: dark)">
+<script>
+// 저장된 테마를 화면이 그려지기 전에 적용 (첫 화면이 번쩍이지 않게). 설정 → 테마에서 바꿈 (main.js)
+try { const t = localStorage.getItem('shape-defense-theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (e) { /* 저장소 사용 불가 */ }
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;600;700&display=swap" rel="stylesheet">
-  <script type="module" crossorigin src="./assets/도형 방어-vbQvCvwt.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/도형 방어-DtYcendM.css">
+  <script type="module" crossorigin src="./assets/도형 방어-B1FLFxlv.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/도형 방어-CnyTBCat.css">
 </head>
 <body>
 <div class="app">
@@ -97,6 +101,9 @@
       <div class="metas">
         <div class="set-row"><b>배경음악</b><button class="set-toggle" id="soundBtn" aria-pressed="true">켜짐</button></div>
         <div class="set-row"><b>자동 게임시작</b><button class="set-toggle" id="autoBtn" aria-pressed="false">꺼짐</button></div>
+        <div class="set-row"><b>테마</b><div class="set-seg" id="themeSeg" role="group" aria-label="테마">
+          <button data-theme-pick="auto">자동</button><button data-theme-pick="light">라이트</button><button data-theme-pick="dark">다크</button>
+        </div></div>
         <button class="btn-sub" id="patchBtn">패치노트</button>
         <button class="btn-sub set-giveup" id="giveupBtn">포기하고 로비로</button>
       </div>
